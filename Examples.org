@@ -37,7 +37,7 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns.png]]
 
-   Although, same as for vars, you can specify only first few letters
+   Furthermore, same as for vars, you can specify only first few letters
    between the periods:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-parts.png]]
