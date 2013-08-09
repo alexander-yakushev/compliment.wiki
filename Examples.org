@@ -6,32 +6,42 @@ completions.
 
    Compliment can complete vars in the current namespace. It looks
    like this:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var.png]]
+
    As you can see, help popup is displayed as well for the completion
    highlighted in a popup menu.
 
    Scoped completions are covered too:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/scoped.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/scoped.png]]
 
    There is more than that to var completion. Take a look:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-parts.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-parts.png]]
+
    For vars containing dashes, you can type only first few symbols for
    each part between the dashes, and Compliment will figure out what
    you want!
 
    Next, with the help of contexts, Compliment can intelligently
    complete =:only= vars you want to =:use= in your =ns= declaration.
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
+
    In this case the completion shows only vars from =clojure.set= namespace.
 
 ** Namespaces
 
    Compliment can do simple namespace completion:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns.png]]
 
    Although, same as for vars, you can specify only first few letters
    between the periods:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-parts.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-parts.png]]
+
    Tired of typing =clojure.java.io=? Just type =c.j.i= and press TAB,
    Compliment will handle it for you!
 
@@ -43,25 +53,31 @@ completions.
    and particularly Dalvik, limitation).
 
    Fuzzy-completion for classes:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-parts.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-parts.png]]
 
 ** Static members
 
    Here's an example of static class-member completion:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/static-member.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/static-member.png]]
 
 ** Non-static members
 
    Example of non-static member completion:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member.png]]
 
    Fuzzy-completion for members splits a prefix on camel-case capital
    letters (like Eclipse do). See this sheer awesomeness:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-parts.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-parts.png]]
 
    If even this is not enough for you, check out what happens if you
    write an object first, and then try to complete a method for it:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context.png]]
+
    See that? Only methods that belong to String are offered!
    Unfortunately, this is limited to vars that contain objects, since
    Compliment won't evaluate the expression at object's position not
@@ -71,6 +87,8 @@ completions.
 
    I'm working on custom completions for Neko library. Right now it
    can complete keyword resources:
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/neko-resource.png]].
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/neko-resource.png]]
+
    Notice a custom help text that shows the value of the resource
    string. Does Eclipse can do THAT?
