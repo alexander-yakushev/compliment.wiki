@@ -1,4 +1,3 @@
-
 This page shows examples of how Compliment handles different
 completions.
 
@@ -91,4 +90,4 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/neko-resource.png]]
 
    Notice a custom help text that shows the value of the resource
-   string. Does Eclipse can do THAT?
+   string. Can Eclipse do THAT?
