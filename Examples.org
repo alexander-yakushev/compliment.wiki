@@ -44,12 +44,12 @@ completions.
    Tired of typing =clojure.java.io=? Just type =c.j.i= and press TAB,
    Compliment will handle it for you!
 
+   Unforetunately, you can only compete namespaces that are used in the current session. This can be solved on JVM by parsing the classpath, but this is not possible on Android, so to maintain compatibility this feature is not used.
+
 ** Classes
 
    Just like namespaces, Compliment allows you to complete classnames
-   (both short and package-qualified). The difference is, though, that
-   in order to complete, you need to have this class imported (JVM,
-   and particularly Dalvik, limitation).
+   (both short and package-qualified). And just the same, in order to complete, you need to have this class imported.
 
    Fuzzy-completion for classes:
 
@@ -68,7 +68,7 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member.png]]
 
    Fuzzy-completion for members splits a prefix on camel-case capital
-   letters (like Eclipse do). See this sheer awesomeness:
+   letters (like Eclipse does). See this sheer awesomeness:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-parts.png]]
 
