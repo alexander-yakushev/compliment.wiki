@@ -1,3 +1,5 @@
 [[https://github.com/alexander-yakushev/compliment/wiki/Examples][Examples]] - examples of default completion cases.
 
 [[https://github.com/alexander-yakushev/compliment/wiki/Context][Context]] - what is a context and how it works.
+
+[[https://github.com/alexander-yakushev/compliment/wiki/Custom-sources][Custom sources]] - how to write your own source as a library developer.
