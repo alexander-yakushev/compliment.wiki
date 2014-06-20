@@ -38,17 +38,6 @@ understanding.
   (:import java.io.File))
 #+END_SRC
 
-   There is one more important transformation that has to be done on
-   client side. All map literals ={...}= are replaced
-   with =(compliment-hashmap ...)= construct. The problem with map
-   literal is that when the completion is initiated inside a map with
-   odd number of elements, Clojure reader will throw an exception.
-
-#+BEGIN_SRC clojure
-;; Calling completion here would fail if map literal was not replaced.
-{(keyword alter-me█)}
-#+END_SRC
-
    Finally the modified context form is passed to the server by
    calling =(compliment.core/completions ...)= together with the
    prefix.
@@ -89,6 +78,17 @@ understanding.
    correspond to map forms. It can be either =:key= or =:value=
    depending on what position is prefix or prefix-containing form.
    Also =:idx= now shows the opposite value in prefix's key-value pair.
+
+   If a map literal contains odd number of elements, a single =nil= is added at
+   the end.
+
+#+BEGIN_SRC clojure
+{:someth█}
+
+;;=>
+
+({:idx nil, :map-role :key, :form {__prefix__ nil}})
+#+END_SRC
 
 ** Context usage
 
