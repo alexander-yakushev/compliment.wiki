@@ -68,7 +68,7 @@ completions.
    into the current namespace. For all others only the basic by-prefix
    completion is available:
 
-   https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-full.png
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-full.png]]
 
 ** Static members
 
