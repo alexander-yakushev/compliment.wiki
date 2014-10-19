@@ -23,8 +23,13 @@ completions.
    each part between the dashes, and Compliment will figure out what
    you want!
 
-   Next, with the help of contexts, Compliment can intelligently
-   complete =:only= vars you want to =:use= in your =ns= declaration.
+   You can actually skip writing dashes too:
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-no-dash.png]]
+
+   Next, with the help of contexts, Compliment can intelligently complete
+   =:only= vars you want to =:use= in your =ns= declaration (same goes for
+   =:require='s =:refer=).
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
 
@@ -41,19 +46,29 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-parts.png]]
 
-   Tired of typing =clojure.java.io=? Just type =c.j.i= and press TAB,
-   Compliment will handle it for you!
+   Or without periods:
 
-   Unforetunately, you can only compete namespaces that are used in the current session. This can be solved on JVM by parsing the classpath, but this is not possible on Android, so to maintain compatibility this feature is not used.
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-no-dot.png]]
+
+   Tired of typing =clojure.java.io=? Just type =cji= and press TAB, Compliment
+   will handle it for you!
+
+   Keep in mind that extra fuzziness (i.e. without periods) works only for
+   namespaces that are loaded into the current session to avoid cluttering
+   completion suggestions.
 
 ** Classes
 
    Just like namespaces, Compliment allows you to complete classnames
-   (both short and package-qualified). And just the same, in order to complete, you need to have this class imported.
-
-   Fuzzy-completion for classes:
+   (both short and package-qualified). Fuzzy-completion for classes:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-parts.png]]
+
+   For performance reasons fuzziness works only for classes that are imported
+   into the current namespace. For all others only the basic by-prefix
+   completion is available:
+
+   https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-full.png
 
 ** Static members
 
@@ -82,6 +97,20 @@ completions.
    Compliment won't evaluate the expression at object's position not
    to mess up with anything.
 
+** Keywords
+
+   Compliment allows to complete any keyword that was used during the current
+   session (or introduced by any of the libraries):
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/keyword.png]]
+
+** Local bindings
+
+   Compliment can complete local bindings introduced by =let=, =defn= and the
+   like:
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/local.png]]
+
 ** Extensions
 
    I'm working on custom completions for Neko library. Right now it
@@ -89,5 +118,4 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/neko-resource.png]]
 
-   Notice a custom help text that shows the value of the resource
-   string. Can Eclipse do THAT?
+   Notice a custom help text that shows the value of the resource string.
