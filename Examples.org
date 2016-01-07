@@ -92,10 +92,10 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context.png]]
 
-   See that? Only methods that belong to String are offered!
+   Did you see that? Only methods that belong to String are offered!
    Unfortunately, this is limited to vars that contain objects, since
-   Compliment won't evaluate the expression at object's position not
-   to mess up with anything.
+   Compliment won't evaluate the expression at object's position in order to not
+   mess anything up.
 
 ** Keywords
 
