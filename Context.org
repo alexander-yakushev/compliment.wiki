@@ -97,3 +97,4 @@ understanding.
 
    - Vars completion in use/require: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/ns_mappings.clj#L31][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_ns_mappings.clj#L56][tests]]
    - Class members completion based on second arg: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/class_members.clj#L75][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_class_members.clj#L27][tests]]
+   - Local bindings source works exclusively with contexts.
