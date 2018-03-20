@@ -1,4 +1,4 @@
-By default the information a completion library has is quite
+By default, the information a completion library has is quite
 restricted. Usually it is only a prefix of a thing that user wants to
 complete. But big IDEs like Eclipse parse entire source files or even
 projects to make their completion more intelligent and
@@ -97,4 +97,4 @@ understanding.
 
    - Vars completion in use/require: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/ns_mappings.clj#L31][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_ns_mappings.clj#L56][tests]]
    - Class members completion based on second arg: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/class_members.clj#L75][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_class_members.clj#L27][tests]]
-   - Local bindings source works exclusively with contexts.
+   - Local bindings source works exclusively through contexts.
