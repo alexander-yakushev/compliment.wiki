@@ -28,8 +28,7 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-no-dash.png]]
 
    Next, with the help of contexts, Compliment can intelligently complete
-   =:only= vars you want to =:use= in your =ns= declaration (same goes for
-   =:require='s =:refer=).
+   =:refer= vars in =:require= (same for =:use= =:only=).
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
 
@@ -70,13 +69,19 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-full.png]]
 
+   Don't remember the package where the class is located? Contextual completion
+   in =ns='s =:import= completes short classnames to fully package-qualified.
+   (In CIDER, you have to enable [[https://cider.readthedocs.io/en/latest/code_completion/#fuzzy-candidate-matching][fuzzy matching]] for this to work.)
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-short-name.png]]
+
 ** Static members
 
    Here's an example of static class-member completion:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/static-member.png]]
 
-** Non-static members
+** Non-static members (methods and fields)
 
    Example of non-static member completion:
 
@@ -87,15 +92,15 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-parts.png]]
 
-   If even this is not enough for you, check out what happens if you
-   write an object first, and then try to complete a method for it:
+   If even this is not enough for you, check out what happens if you write a
+   type-hinted symbol first, and then try to complete a method for it:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context.png]]
 
-   Did you see that? Only methods that belong to String are offered!
-   Unfortunately, this is limited to vars that contain objects, since
-   Compliment won't evaluate the expression at object's position in order to not
-   mess anything up.
+   Did you see that? Only methods that belong to String are offered! Compliment
+   will even track if the symbol was type-hinted earlier.
+
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context-let.png]]
 
 ** Keywords
 
@@ -111,11 +116,8 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/local.png]]
 
-** Extensions
+** Special forms
 
-   I'm working on custom completions for Neko library. Right now it
-   can complete keyword resources:
+   Compliment is aware of special Clojure forms like =recur= or =true=.
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/neko-resource.png]]
-
-   Notice a custom help text that shows the value of the resource string.
+   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/special.png]]
