@@ -38,7 +38,7 @@ understanding.
   (:import java.io.File))
 #+END_SRC
 
-   Finally the modified context form is passed to the server by
+   Finally the modified context form is passed as a string to the server by
    calling =(compliment.core/completions ...)= together with the
    prefix.
 
