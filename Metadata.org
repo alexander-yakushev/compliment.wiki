@@ -3,9 +3,9 @@ attaching metadata to them. Similarly to how CIDER e.g. allows to customize
 custom indentation rules for your function/macro by attaching [[https://docs.cider.mx/cider/1.1/config/indentation.html#dynamic-indentation][:style/indent]]
 metadata, Compliment supports a few such meta keys too.
 
-** :compliment/hidden true
+** :completion/hidden true
 
-Adding =:compliment/hidden true= to a Var will prevent Compliment from offering
+Adding =:completion/hidden true= to a Var will prevent Compliment from offering
 that Var as a suggestion candidate, like if it was private. This can be used for
 cases where you don't want to expose and encourage some "private API" to the
 user, but at the same time you cannot make it private because the other
