@@ -92,6 +92,8 @@ completions.
    If you write a type-hinted symbol first and then try to complete a method for it,
    only the members for that class are offered:
 
+   [[images/member-context-2.png]]
+
    [[images/member-context.png]]
 
    Compliment will also track if the symbol was locally type-hinted earlier:
