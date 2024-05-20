@@ -16,8 +16,7 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/scoped.png]]
 
    For vars containing dashes, you can type only the first few symbols for
-   each part between the dashes and Compliment will figure out what
-   you want!
+   each part between the dashes:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-parts.png]]
 
@@ -26,11 +25,12 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-no-dash.png]]
 
    With the help of contexts, Compliment can intelligently complete
-   =:refer= vars in =:require= (same for =:use= =:only=).
+   =:refer= vars in =:require= (same for =:use= =:only=). In this case the completion shows 
+   only the vars from =clojure.set= namespace:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
 
-   In this case the completion shows only vars from =clojure.set= namespace.
+   
 
 ** Namespaces
 
@@ -48,7 +48,7 @@ completions.
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-no-dot.png]]
 
    Tired of typing =clojure.java.io=? Just type =cji= and press TAB, Compliment
-   will handle it for you!
+   will handle it for you.
 
    Keep in mind that extra fuzziness (i.e. without periods) works only for
    namespaces that are loaded into the current session to avoid cluttering
