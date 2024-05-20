@@ -95,6 +95,6 @@ understanding.
    A few examples of context usage can be found in default Compliment
    sources.
 
-   - Vars completion in use/require: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/ns_mappings.clj#L31][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_ns_mappings.clj#L56][tests]]
-   - Class members completion based on second arg: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/class_members.clj#L75][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_class_members.clj#L27][tests]]
+   - Vars completion in use/require: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/vars.clj][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_vars.clj][tests]]
+   - Class members completion based on second arg: [[https://github.com/alexander-yakushev/compliment/blob/master/src/compliment/sources/class_members.clj][code]], [[https://github.com/alexander-yakushev/compliment/blob/master/test/compliment/sources/t_class_members.clj][tests]]
    - Local bindings source works exclusively through contexts.
