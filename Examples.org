@@ -6,29 +6,29 @@ completions.
    Compliment can complete vars in the current namespace. It looks
    like this:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var.png]]
+   [[images/var.png]]
 
    As you can see, a help popup is displayed as well for the completion
    highlighted in a popup menu.
 
    Scoped completions are covered, too:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/scoped.png]]
+   [[images/scoped.png]]
 
    For vars containing dashes, you can type only the first few symbols for
    each part between the dashes:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-parts.png]]
+   [[images/var-parts.png]]
 
    You can actually skip writing dashes:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-no-dash.png]]
+   [[images/var-no-dash.png]]
 
    With the help of contexts, Compliment can intelligently complete
    =:refer= vars in =:require= (same for =:use= =:only=). In this case the completion shows 
    only the vars from =clojure.set= namespace:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
+   [[images/var-ns.png]]
 
    
 
@@ -36,16 +36,16 @@ completions.
 
    Compliment can do simple namespace completion:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns.png]]
+   [[images/ns.png]]
 
    Furthermore, same as for vars, you can specify only first few letters
    between the periods:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-parts.png]]
+   [[images/ns-parts.png]]
 
    Or without periods:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/ns-no-dot.png]]
+   [[images/ns-no-dot.png]]
 
    Tired of typing =clojure.java.io=? Just type =cji= and press TAB, Compliment
    will handle it for you.
@@ -59,63 +59,63 @@ completions.
    Just like namespaces, Compliment allows you to complete classnames
    (both short and package-qualified). Fuzzy-completion for classes:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-parts.png]]
+   [[images/class-parts.png]]
 
    For performance reasons fuzziness works only for classes that are imported
    into the current namespace. For all others only the basic by-prefix
    completion is available:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-full.png]]
+   [[images/class-full.png]]
 
    Don't remember the package where the class is located? Contextual completion
    in =ns='s =:import= completes short classnames to fully package-qualified.
    (In CIDER, you have to enable [[https://cider.readthedocs.io/en/latest/code_completion/#fuzzy-candidate-matching][fuzzy matching]] for this to work.)
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/class-short-name.png]]
+   [[images/class-short-name.png]]
 
 ** Static members
 
    Here's an example of static class-member completion:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/static-member.png]]
+   [[images/static-member.png]]
 
 ** Non-static members (methods and fields)
 
    Example of non-static member completion:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member.png]]
+   [[images/member.png]]
 
    Fuzzy-completion for members splits a prefix on camel-case capital
    letters (like Eclipse does). See this sheer awesomeness:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-parts.png]]
+   [[images/member-parts.png]]
 
    If even this is not enough for you, check out what happens if you write a
    type-hinted symbol first, and then try to complete a method for it:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context.png]]
+   [[images/member-context.png]]
 
    Did you see that? Only methods that belong to String are offered! Compliment
    will even track if the symbol was type-hinted earlier.
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/member-context-let.png]]
+   [[images/member-context-let.png]]
 
 ** Keywords
 
    Compliment allows to complete any keyword that was used during the current
    session (or introduced by any of the libraries):
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/keyword.png]]
+   [[images/keyword.png]]
 
 ** Local bindings
 
    Compliment can complete local bindings introduced by =let=, =defn= and the
    like:
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/local.png]]
+   [[images/local.png]]
 
 ** Special forms
 
    Compliment is aware of special Clojure forms like =recur= or =true=.
 
-   [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/special.png]]
+   [[images/special.png]]
