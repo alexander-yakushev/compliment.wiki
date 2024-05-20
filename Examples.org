@@ -8,26 +8,24 @@ completions.
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var.png]]
 
-   As you can see, help popup is displayed as well for the completion
+   As you can see, a help popup is displayed as well for the completion
    highlighted in a popup menu.
 
-   Scoped completions are covered too:
+   Scoped completions are covered, too:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/scoped.png]]
 
-   There is more than that to var completion. Take a look:
+   For vars containing dashes, you can type only the first few symbols for
+   each part between the dashes and Compliment will figure out what
+   you want!
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-parts.png]]
 
-   For vars containing dashes, you can type only first few symbols for
-   each part between the dashes, and Compliment will figure out what
-   you want!
-
-   You can actually skip writing dashes too:
+   You can actually skip writing dashes:
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-no-dash.png]]
 
-   Next, with the help of contexts, Compliment can intelligently complete
+   With the help of contexts, Compliment can intelligently complete
    =:refer= vars in =:require= (same for =:use= =:only=).
 
    [[https://raw.github.com/alexander-yakushev/compliment/master/doc/images/var-ns.png]]
