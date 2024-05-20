@@ -85,17 +85,16 @@ completions.
    [[images/member.png]]
 
    Fuzzy-completion for members splits a prefix on camel-case capital
-   letters (like Eclipse does). See this sheer awesomeness:
+   letters (like Eclipse does):
 
    [[images/member-parts.png]]
 
-   If even this is not enough for you, check out what happens if you write a
-   type-hinted symbol first, and then try to complete a method for it:
+   If you write a type-hinted symbol first and then try to complete a method for it,
+   only the members for that class are offered:
 
    [[images/member-context.png]]
 
-   Did you see that? Only methods that belong to String are offered! Compliment
-   will even track if the symbol was type-hinted earlier.
+   Compliment will also track if the symbol was locally type-hinted earlier:
 
    [[images/member-context-let.png]]
 
