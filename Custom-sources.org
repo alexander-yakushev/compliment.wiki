@@ -50,5 +50,3 @@ sense in the context of their libraries.
     #+END_SRC
 
     =init-source= should be called during your library initialization.
-    Or you can encourage user to add this function to
-    [[https://github.com/technomancy/leiningen/blob/master/sample.project.clj#L311][:repl-options/:init]] in their =profile.clj=.
