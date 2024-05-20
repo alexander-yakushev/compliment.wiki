@@ -1,7 +1,6 @@
 Compliment uses a flexible system of completion sources. This allows
 library developers to write custom sources for completion that makes
-sense in the context of their libraries. For example, Neko library
-has a custom source for completing [[https://github.com/alexander-yakushev/compliment/wiki/Examples#extensions][in-application resources]].
+sense in the context of their libraries.
 
 ** Creating a completion source
 
