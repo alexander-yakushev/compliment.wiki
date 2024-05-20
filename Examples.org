@@ -30,8 +30,6 @@ completions.
 
    [[images/var-ns.png]]
 
-   
-
 ** Namespaces
 
    Compliment can do simple namespace completion:
@@ -70,7 +68,7 @@ completions.
    Or you can type in just the short classname to complete the fully qualified name.
    (In CIDER, you have to enable [[https://cider.readthedocs.io/en/latest/code_completion/#fuzzy-candidate-matching][fuzzy matching]] for this to work.)
 
-   [[https://github.com/alexander-yakushev/compliment/assets/468477/565dd07c-b596-47be-b5aa-ed01c1228b9d]]
+   [[images/class-short-name-1.png]]
 
    [[images/class-short-name.png]]
 
