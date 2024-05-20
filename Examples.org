@@ -61,15 +61,16 @@ completions.
 
    [[images/class-parts.png]]
 
-   For performance reasons fuzziness works only for classes that are imported
-   into the current namespace. For all others only the basic by-prefix
+   For performance reasons, fuzziness works only for classes that are imported
+   into the current namespace. For all others, the basic by-prefix
    completion is available:
 
    [[images/class-full.png]]
 
-   Don't remember the package where the class is located? Contextual completion
-   in =ns='s =:import= completes short classnames to fully package-qualified.
+   Or you can type in just the short classname to complete the fully qualified name.
    (In CIDER, you have to enable [[https://cider.readthedocs.io/en/latest/code_completion/#fuzzy-candidate-matching][fuzzy matching]] for this to work.)
+
+   [[https://github.com/alexander-yakushev/compliment/assets/468477/565dd07c-b596-47be-b5aa-ed01c1228b9d]]
 
    [[images/class-short-name.png]]
 
